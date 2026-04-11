@@ -7,8 +7,8 @@ def info(title):
     print(f"\n{'='*50}")
     print(f"{title}")
     print(f"module name: {__name__}")
-    print(f"parent process (PID): {os.getppid()}")
-    print(f"process id (PID): {os.getpid()}")
+    print(f"Show parent process (PID): {os.getppid()}")
+    print(f"Show process id (PID): {os.getpid()}")
     print(f"{'='*50}")
 
 def f(name):
