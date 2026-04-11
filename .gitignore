@@ -3,3 +3,8 @@
 
 # файлы большого размера
 data/
+
+venv/Include/
+venv/Lib/
+venv/Scripts/
+
