@@ -4,6 +4,10 @@
 # файлы большого размера
 data/
 
+# venv/
+# .venv/
+# env/
+# ENV/
 venv/Include/
 venv/Lib/
 venv/Scripts/
